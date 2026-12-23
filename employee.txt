@@ -2,8 +2,10 @@ Employee ID: E101
 Name: Chaarumathi
 Role: Software Intern
 Department: IT
+Location : Chennai
 
 Employee ID: E102
 Name: Janavi
 Role: HR executive
 Department: HR
+Location : Coimbatore
