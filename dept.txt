@@ -1,7 +1,11 @@
 Department ID: D01
 Department Name: IT
 Manager: Veeranaveen
+Location : Coimbatore
+Team size : 10
 
 Department ID: D02
-Department Name: HR
+Department Name: IT
 Manager: Vikash
+Location: Coimbatore
+Team size : 10
