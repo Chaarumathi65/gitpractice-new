@@ -1,0 +1,7 @@
+Department ID: D01
+Department Name: IT
+Manager: Veeranaveen
+
+Department ID: D02
+Department Name: HR
+Manager: Vikash

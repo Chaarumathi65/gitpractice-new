@@ -1,0 +1,9 @@
+Employee ID: E101
+Name: Chaarumathi
+Role: Software Intern
+Department: IT
+
+Employee ID: E102
+Name: Janavi
+Role: HR executive
+Department: HR
